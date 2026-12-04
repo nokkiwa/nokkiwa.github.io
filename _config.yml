@@ -21,6 +21,7 @@
 title: KLOG
 tagline: 홈서버·셀프호스팅 실전 기록
 author: Nokkiwa
+lang: ko # <html lang> — 비우면 템플릿 기본값 " en"이 나감
 email: Nokkiwa@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   집에서 24시간 돌리는 우분투 홈서버를 직접 운영하며 겪은 일을 기록합니다.
